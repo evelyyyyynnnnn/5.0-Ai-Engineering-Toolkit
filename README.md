@@ -3,103 +3,65 @@
 [![tests](https://github.com/evelyyyyynnnnn/5.0-Ai-Engineering-Toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/evelyyyyynnnnn/5.0-Ai-Engineering-Toolkit/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24094775.svg)](https://doi.org/10.5281/zenodo.24094775)
 
-Shared, installable engineering infrastructure behind the endeavor. Four rebuilt projects carry it.
+Shared, installable engineering infrastructure behind the portfolio: evaluating
+whether language models fabricate answers, tracing extracted values to their source
+span, and the research and risk tooling the other repositories use.
 
-Part of a five-repository portfolio on one theme: **optimization-driven,
-system-level decision frameworks** —
-integrating operations research, mathematical optimization and applied AI — for
-domains where a wrong decision carries systemic consequences. The three pillars
-are financial stability, healthcare safety and secure digital infrastructure.
+Part of a five-repository portfolio on verifiable AI for high-stakes decisions,
+alongside secure agent infrastructure (`1.0`), healthcare safety (`2.0`), financial
+stability (`3.0`) and decision auditing (`4.0`).
 
 | | |
 |---|---|
-| Projects with measured results | **4 of 5** |
-| Tests across the suites | **172** |
-| Running on real third-party data | **4 of 5** |
-| Most recent reportable run | 2026-09-07 |
-| Verdict | **Four of five projects measured on real data** |
-
-> "Measured" means: original work, a stated method, real data at a stated
-> scale, a measured result, and a README a reviewer can follow. Counts exclude
-> duplicates, forks of third-party work, retired projects, and asset-only
-> folders.
+| Projects with a recorded run on real data | **4 of 5** (the fetch harness is tooling, by design) |
+| Tests across the five suites | **172** |
+| Most recent reportable run | 2026-09-12 |
 
 ## Projects
 
-| Folder | Project | Pillar | Evidence value |
-|---|---|---|---|
-| [`3-quant-productivity-toolkit/`](3-quant-productivity-toolkit/) | Quant Researcher Productivity Toolkit | Financial Stability | CORE — the only honest route to the downloads claim |
-| [`2-llm-eval-calibration-harness/`](2-llm-eval-calibration-harness/) | LLM Evaluation & Calibration Harness for Finance | Cross-cutting | CORE — serves the hallucination and verification argument |
-| [`1-data-provenance-library/`](1-data-provenance-library/) | Data Provenance / Lineage Library | Financial Stability | CORE — the through-line of the whole endeavor |
-| [`4-risk-portfolio-saas/`](4-risk-portfolio-saas/) | Risk-Portfolio SaaS Prototype | Financial Stability | CORE — the strongest of the four Notion tool ideas |
+| Folder | Project | Data in the recorded run | Run | Tests |
+|---|---|---|---|---|
+| [`1-data-provenance-library/`](1-data-provenance-library/) | Data Provenance / Lineage Library (`spanlineage`) | SEC EDGAR XBRL company-concept API | 2026-09-06 | 33 |
+| [`2-llm-eval-calibration-harness/`](2-llm-eval-calibration-harness/) | LLM Evaluation & Calibration Harness for Finance | SEC EDGAR XBRL company-concept API | 2026-09-12 | 49 |
+| [`3-quant-productivity-toolkit/`](3-quant-productivity-toolkit/) | Quant Researcher Productivity Toolkit (`qkit-research`) | Fama-French daily research factors | 2026-09-07 | 42 |
+| [`4-risk-portfolio-saas/`](4-risk-portfolio-saas/) | Risk-Portfolio Prototype | Fama-French 10 industry daily returns | 2026-09-07 | 38 |
+| [`5-data-fetch-harness/`](5-data-fetch-harness/) | Data Fetch Harness | Tooling; no measured result of its own | — | 10 |
 
-## What each one is
+## Headline result
 
-### 1. Quant Researcher Productivity Toolkit — [`3-quant-productivity-toolkit/`](3-quant-productivity-toolkit/)
+### LLM Evaluation & Calibration Harness — [`2-llm-eval-calibration-harness/`](2-llm-eval-calibration-harness/)
 
-The Notion 综合性工具 idea shipped as a real, installable package with public download statistics.
+Two open language models, `qwen2.5-coder:7b` and `gemma4`, run locally at
+temperature 0, answered **22 questions** whose answers are values filed with the SEC
+(10 answerable, 8 unanswerable, 4 traps). Neither produced a fabricated answer
+(fabrication rate **0.0**; accuracy **1.0** each), against **0.9091** for the best
+deterministic stub scored alongside them.
 
-*Why it earns its place:* The credible home for the "LLM agent platform, 2,000+ downloads" claim, which currently has no package behind it.
+Limits: a small question set from two companies, scored by a lexical grader.
+Sources: `results/llm-qwen2-5-coder-7b-real.json` and
+`results/llm-gemma4-latest-real.json` (generated 2026-09-12). The project's
+`results/latest-real.json` is a stub-only run (`any_language_model_run: false`) and
+measures the harness, not a model.
 
-*Target scale:* Public registry download statistics
+For the other projects, the figures are in each project's own README and results
+file, with the run date. No figure is quoted on this page unless it is.
 
-### 2. LLM Evaluation & Calibration Harness for Finance — [`2-llm-eval-calibration-harness/`](2-llm-eval-calibration-harness/)
+## Packages
 
-Grounding, citation accuracy and refusal behaviour evaluation for LLMs applied to finance.
-
-*Why it earns its place:* Accuracy and calibration come apart: a model can be right often and confidently wrong on the rest, and it is refusal behaviour that decides whether such an error ever reaches a user. Scoring grounding, citation accuracy and refusal together — rather than accuracy alone — is the point of the harness.
-
-*Target scale:* Public filings and public financial corpora
-
-### 3. Data Provenance / Lineage Library — [`1-data-provenance-library/`](1-data-provenance-library/)
-
-Span-level citations from extracted values back to their source documents.
-
-*Why it earns its place:* Shared infrastructure with the private-credit project in 3.0; provenance is the through-line of your whole endeavor.
-
-*Target scale:* Shared across repos 3.0 and 5.0
-
-### 4. Risk-Portfolio SaaS Prototype — [`4-risk-portfolio-saas/`](4-risk-portfolio-saas/)
-
-The Notion 风控组合SaaS idea built as a working risk-portfolio prototype.
-
-*Why it earns its place:* Risk tooling maps directly onto the financial-stability pillar. Of the four items in the Notion 综合性工具 section, this is the one to build.
-
-*Target scale:* Portfolio universes from repo 3.0
-
-## Repository layout
-
-```
-5.0-Ai-Engineering-Toolkit/
-├── 3-quant-productivity-toolkit/
-├── 4-risk-portfolio-saas/
-├── 1-data-provenance-library/
-└── 2-llm-eval-calibration-harness/
-```
-
-Every rebuilt project carries the same skeleton: `README.md`, `src/`, `data/`, `results/`, `tests/`, `website/`.
-
-> Earlier and off-theme prior work (dashboards, consumer apps, templates, and other non-endeavor folders) has been moved to a separate `archive-prior-work` repository to keep this repository focused on the endeavor. It remains recoverable from this repository's git history.
+Both packages are on PyPI: `spanlineage` (tag `spanlineage-v0.1.0`)
+and `qkit-research` (tag `qkit-v0.1.0`). No download count or user is claimed.
 
 ## Ground rules
 
 1. **No number without a run log.** Any figure quoted anywhere in this
-   repository must appear in that project's `results/README.md` with a run
-   date behind it.
-2. **No simulated data under a real claim.** Sample data lives in
-   `data/sample/`, labelled, and is never the source of a cited figure.
+   repository traces to that project's results file, with the run date inside it.
+2. **No simulated data under a real claim.**
 3. **Adoption must be documentable** — named institutions, dated
-   correspondence, registry statistics. Never an inflated count.
+   correspondence, registry statistics. None is claimed here.
 4. **Third-party and forked code stays labelled** and is never counted.
-
----
-Structure only — no results are claimed here unless a project's `results/README.md` records a dated run.
 
 ## Licence
 
-[Apache License 2.0](LICENSE). The code, benchmarks and documentation in this
-repository may be reused, modified and redistributed under its terms, including
-by projects that need a patent grant to incorporate them.
-
-Third-party data and vendored code kept under `*/data/` and
-`historical-archive/` carry their own terms and are labelled where they appear.
+[Apache License 2.0](LICENSE). Third-party data and vendored code kept under
+`*/data/` and `historical-archive/` carry their own terms and are labelled where
+they appear.
