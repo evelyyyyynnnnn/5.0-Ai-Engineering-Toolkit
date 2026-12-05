@@ -81,7 +81,11 @@ projects() {
   done
 }
 
-mapfile -t PROJECTS < <(projects)
+# A read loop rather than `mapfile`, which bash 3.2 (the macOS default) lacks.
+PROJECTS=()
+while IFS= read -r proj; do
+  PROJECTS+=("$proj")
+done < <(projects)
 
 if [ "${#PROJECTS[@]}" -eq 0 ]; then
   echo "No project with a data/fetch.py under $ROOT."
