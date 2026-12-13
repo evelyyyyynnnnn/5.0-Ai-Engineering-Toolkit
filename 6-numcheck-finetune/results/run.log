@@ -1,0 +1,130 @@
+== 1. build the dataset from public FRED series
+(data/ exists; set REBUILD=1 to rebuild)
+== 1b. non-model baselines
+{
+ "exact_sentence": {
+  "all": 0.5495,
+  "test_seen_series": 0.5431,
+  "test_unseen_series": 0.5556,
+  "phrasing_seen": 0.5589,
+  "phrasing_unseen": 0.5404
+ },
+ "number_lookup": {
+  "all": 0.5583,
+  "test_seen_series": 0.5691,
+  "test_unseen_series": 0.5479,
+  "phrasing_seen": 0.5649,
+  "phrasing_unseen": 0.5519
+ }
+}
+== 2. score the base model (before)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  96%|█████████▌| 279/290 [00:00<00:00, 2698.83it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2737.14it/s]
+fatal: not a git repository (or any of the parent directories): .git
+{
+ "all": 0.2243,
+ "test_seen_series": 0.2265,
+ "test_unseen_series": 0.2222,
+ "phrasing_seen": 0.2315,
+ "phrasing_unseen": 0.2173
+}
+== 3. LoRA fine-tune
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:25,  1.40it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 405.06it/s]
+<venv>/lib/python3.13/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+{"device": "mps", "trainable_params": 8798208, "train_examples": 2137, "val_loss_before": 0.542}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+epoch 1 step 10/804 loss 0.4347 44s
+epoch 1 step 20/804 loss 0.3430 90s
+epoch 1 step 30/804 loss 0.2912 135s
+epoch 1 step 40/804 loss 0.2570 179s
+epoch 1 step 50/804 loss 0.2378 223s
+epoch 1 step 60/804 loss 0.2289 267s
+epoch 1 step 70/804 loss 0.2158 311s
+epoch 1 step 80/804 loss 0.2081 355s
+epoch 1 step 90/804 loss 0.2020 398s
+epoch 1 step 100/804 loss 0.1989 442s
+epoch 1 step 110/804 loss 0.2165 486s
+epoch 1 step 120/804 loss 0.2095 531s
+epoch 1 step 130/804 loss 0.2034 574s
+epoch 1 step 140/804 loss 0.1990 618s
+epoch 1 step 150/804 loss 0.1954 661s
+epoch 1 step 160/804 loss 0.1898 705s
+epoch 1 step 170/804 loss 0.1881 748s
+epoch 1 step 180/804 loss 0.1849 792s
+epoch 1 step 190/804 loss 0.1794 836s
+epoch 1 step 200/804 loss 0.1760 879s
+epoch 1 step 210/804 loss 0.1716 925s
+epoch 1 step 220/804 loss 0.1673 969s
+epoch 1 step 230/804 loss 0.1638 1014s
+epoch 1 step 240/804 loss 0.1604 1058s
+epoch 1 step 250/804 loss 0.1586 1102s
+epoch 1 step 260/804 loss 0.1565 1146s
+{"epoch": 1, "train_loss": 0.1532, "val_loss": 0.0573, "elapsed_s": 1215.3}
+epoch 2 step 270/804 loss 0.0445 1225s
+epoch 2 step 280/804 loss 0.0551 1269s
+epoch 2 step 290/804 loss 0.0785 1313s
+epoch 2 step 300/804 loss 0.0797 1356s
+epoch 2 step 310/804 loss 0.0850 1399s
+epoch 2 step 320/804 loss 0.0766 1443s
+epoch 2 step 330/804 loss 0.0709 1486s
+epoch 2 step 340/804 loss 0.0680 1530s
+epoch 2 step 350/804 loss 0.0708 1574s
+epoch 2 step 360/804 loss 0.0701 1618s
+epoch 2 step 370/804 loss 0.0697 1661s
+epoch 2 step 380/804 loss 0.0671 1705s
+epoch 2 step 390/804 loss 0.0645 1749s
+epoch 2 step 400/804 loss 0.0678 1792s
+epoch 2 step 410/804 loss 0.0675 1835s
+epoch 2 step 420/804 loss 0.0674 1878s
+epoch 2 step 430/804 loss 0.0670 1922s
+epoch 2 step 440/804 loss 0.0664 1965s
+epoch 2 step 450/804 loss 0.0647 2009s
+epoch 2 step 460/804 loss 0.0646 2056s
+epoch 2 step 470/804 loss 0.0654 2101s
+epoch 2 step 480/804 loss 0.0661 2144s
+epoch 2 step 490/804 loss 0.0654 2190s
+epoch 2 step 500/804 loss 0.0655 2234s
+epoch 2 step 510/804 loss 0.0649 2277s
+epoch 2 step 520/804 loss 0.0645 2321s
+epoch 2 step 530/804 loss 0.0632 2365s
+{"epoch": 2, "train_loss": 0.0634, "val_loss": 0.0414, "elapsed_s": 2424.1}
+epoch 3 step 540/804 loss 0.0497 2442s
+epoch 3 step 550/804 loss 0.0405 2486s
+epoch 3 step 560/804 loss 0.0371 2529s
+epoch 3 step 570/804 loss 0.0418 2573s
+epoch 3 step 580/804 loss 0.0422 2616s
+epoch 3 step 590/804 loss 0.0446 2660s
+epoch 3 step 600/804 loss 0.0476 2704s
+epoch 3 step 610/804 loss 0.0471 2747s
+epoch 3 step 620/804 loss 0.0470 2791s
+epoch 3 step 630/804 loss 0.0458 2834s
+epoch 3 step 640/804 loss 0.0456 2877s
+epoch 3 step 650/804 loss 0.0461 2921s
+epoch 3 step 660/804 loss 0.0473 2964s
+epoch 3 step 670/804 loss 0.0471 3008s
+epoch 3 step 680/804 loss 0.0470 3051s
+epoch 3 step 690/804 loss 0.0451 3095s
+epoch 3 step 700/804 loss 0.0445 3138s
+epoch 3 step 710/804 loss 0.0451 3181s
+epoch 3 step 720/804 loss 0.0453 3224s
+epoch 3 step 730/804 loss 0.0454 3268s
+epoch 3 step 740/804 loss 0.0452 3311s
+epoch 3 step 750/804 loss 0.0443 3354s
+epoch 3 step 760/804 loss 0.0440 3397s
+epoch 3 step 770/804 loss 0.0440 3441s
+epoch 3 step 780/804 loss 0.0447 3485s
+epoch 3 step 790/804 loss 0.0453 3528s
+epoch 3 step 800/804 loss 0.0449 3571s
+{"epoch": 3, "train_loss": 0.0447, "val_loss": 0.0368, "elapsed_s": 3621.7}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== 4. score the fine-tuned model (after)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:32,  1.36it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 392.08it/s]
+fatal: not a git repository (or any of the parent directories): .git
+{
+ "all": 0.7444,
+ "test_seen_series": 0.8257,
+ "test_unseen_series": 0.6667,
+ "phrasing_seen": 0.8084,
+ "phrasing_unseen": 0.6827
+}
+== done: compare results/base-real.json with results/lora-real.json

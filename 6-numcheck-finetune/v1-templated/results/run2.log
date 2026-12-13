@@ -1,0 +1,270 @@
+== 3. LoRA fine-tune
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:36,  1.34it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 385.78it/s]
+<venv>/lib/python3.13/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+{"device": "mps", "trainable_params": 8798208, "train_examples": 1440, "val_loss_before": 0.4514}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+epoch 1 step 10/540 loss 0.3112 30s
+epoch 1 step 20/540 loss 0.1926 60s
+epoch 1 step 30/540 loss 0.1320 90s
+epoch 1 step 40/540 loss 0.0991 120s
+epoch 1 step 50/540 loss 0.0793 151s
+epoch 1 step 60/540 loss 0.0661 182s
+epoch 1 step 70/540 loss 0.0566 212s
+epoch 1 step 80/540 loss 0.0496 242s
+epoch 1 step 90/540 loss 0.0441 272s
+epoch 1 step 100/540 loss 0.0397 302s
+epoch 1 step 110/540 loss 0.0361 332s
+epoch 1 step 120/540 loss 0.0331 361s
+epoch 1 step 130/540 loss 0.0305 391s
+epoch 1 step 140/540 loss 0.0283 421s
+epoch 1 step 150/540 loss 0.0264 451s
+epoch 1 step 160/540 loss 0.0248 483s
+epoch 1 step 170/540 loss 0.0233 513s
+epoch 1 step 180/540 loss 0.0220 542s
+{"epoch": 1, "train_loss": 0.022, "val_loss": 0.0, "elapsed_s": 559.0}
+epoch 2 step 190/540 loss 0.0000 589s
+epoch 2 step 200/540 loss 0.0000 619s
+epoch 2 step 210/540 loss 0.0000 648s
+epoch 2 step 220/540 loss 0.0000 678s
+epoch 2 step 230/540 loss 0.0000 708s
+epoch 2 step 240/540 loss 0.0000 737s
+epoch 2 step 250/540 loss 0.0000 766s
+epoch 2 step 260/540 loss 0.0000 796s
+epoch 2 step 270/540 loss 0.0000 825s
+epoch 2 step 280/540 loss 0.0000 855s
+epoch 2 step 290/540 loss 0.0000 885s
+epoch 2 step 300/540 loss 0.0000 916s
+epoch 2 step 310/540 loss 0.0000 946s
+epoch 2 step 320/540 loss 0.0000 977s
+epoch 2 step 330/540 loss 0.0000 1007s
+epoch 2 step 340/540 loss 0.0000 1037s
+epoch 2 step 350/540 loss 0.0000 1067s
+epoch 2 step 360/540 loss 0.0000 1097s
+{"epoch": 2, "train_loss": 0.0, "val_loss": 0.0, "elapsed_s": 1114.2}
+epoch 3 step 370/540 loss 0.0000 1144s
+epoch 3 step 380/540 loss 0.0000 1174s
+epoch 3 step 390/540 loss 0.0000 1204s
+epoch 3 step 400/540 loss 0.0000 1234s
+epoch 3 step 410/540 loss 0.0000 1264s
+epoch 3 step 420/540 loss 0.0000 1295s
+epoch 3 step 430/540 loss 0.0000 1325s
+epoch 3 step 440/540 loss 0.0000 1356s
+epoch 3 step 450/540 loss 0.0000 1386s
+epoch 3 step 460/540 loss 0.0000 1416s
+epoch 3 step 470/540 loss 0.0000 1447s
+epoch 3 step 480/540 loss 0.0000 1477s
+epoch 3 step 490/540 loss 0.0000 1506s
+epoch 3 step 500/540 loss 0.0000 1536s
+epoch 3 step 510/540 loss 0.0000 1566s
+epoch 3 step 520/540 loss 0.0000 1596s
+epoch 3 step 530/540 loss 0.0000 1627s
+epoch 3 step 540/540 loss 0.0000 1657s
+{"epoch": 3, "train_loss": 0.0, "val_loss": 0.0, "elapsed_s": 1673.7}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== 4. score the fine-tuned model (after)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:35,  1.34it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 387.75it/s]
+fatal: not a git repository (or any of the parent directories): .git
+{
+ "test_file_sha256": "397251872db9035eacde13f2e980a231649514798a8706e9562af696d638acaa",
+ "all": {
+  "n": 643,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 176
+   },
+   "REFUTED": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 351
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 116
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_digit_swap": {
+    "correct": 47,
+    "n": 47,
+    "accuracy": 1.0
+   },
+   "altered_scale_x10": {
+    "correct": 70,
+    "n": 70,
+    "accuracy": 1.0
+   },
+   "altered_small": {
+    "correct": 117,
+    "n": 117,
+    "accuracy": 1.0
+   },
+   "exact": {
+    "correct": 117,
+    "n": 117,
+    "accuracy": 1.0
+   },
+   "exact_other_series": {
+    "correct": 59,
+    "n": 59,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 116,
+    "n": 116,
+    "accuracy": 1.0
+   },
+   "wrong_period_value": {
+    "correct": 117,
+    "n": 117,
+    "accuracy": 1.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "SUPPORTED": 176,
+   "REFUTED": 351,
+   "NOT_ENOUGH_INFO": 116
+  }
+ },
+ "test_seen_series": {
+  "n": 353,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 118
+   },
+   "REFUTED": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 177
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 58
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_digit_swap": {
+    "correct": 19,
+    "n": 19,
+    "accuracy": 1.0
+   },
+   "altered_scale_x10": {
+    "correct": 40,
+    "n": 40,
+    "accuracy": 1.0
+   },
+   "altered_small": {
+    "correct": 59,
+    "n": 59,
+    "accuracy": 1.0
+   },
+   "exact": {
+    "correct": 59,
+    "n": 59,
+    "accuracy": 1.0
+   },
+   "exact_other_series": {
+    "correct": 59,
+    "n": 59,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "wrong_period_value": {
+    "correct": 59,
+    "n": 59,
+    "accuracy": 1.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "SUPPORTED": 118,
+   "REFUTED": 177,
+   "NOT_ENOUGH_INFO": 58
+  }
+ },
+ "test_unseen_series": {
+  "n": 290,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 58
+   },
+   "REFUTED": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 174
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 58
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_digit_swap": {
+    "correct": 28,
+    "n": 28,
+    "accuracy": 1.0
+   },
+   "altered_scale_x10": {
+    "correct": 30,
+    "n": 30,
+    "accuracy": 1.0
+   },
+   "altered_small": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "exact": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "wrong_period_value": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "SUPPORTED": 58,
+   "REFUTED": 174,
+   "NOT_ENOUGH_INFO": 58
+  }
+ }
+}
+== done

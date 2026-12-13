@@ -62,7 +62,11 @@ v1 claims reused the source's own wording. The fine-tuned model reached 1.0, but
 - Qwen/Qwen2.5-0.5B-Instruct (Apache-2.0)
 - LoRA rank 16 on all attention and MLP projections (8.8 M trainable parameters)
 - 3 epochs, learning rate 2e-4, effective batch 8, seed 42
-- Trained on an Apple M4 (MPS) in 3,622 s. Log: `results/train-log.json`. The adapter weights are not committed.
+- Trained on an Apple M4 (MPS) in 3,622 s. Logs: `results/train-log.json` and the full console output in `results/run.log`.
+- The trained adapters are attached to the GitHub release [`numcheck-v0.1.0`](https://github.com/evelyyyyynnnnn/5.0-Ai-Engineering-Toolkit/releases/tag/numcheck-v0.1.0), not committed:
+  - `numcheck-v2-lora-adapter.zip` (this run). SHA-256 of `adapter_model.safetensors`: `3cf6628643e9d01ca7278f2a0491a9ede4d2a5372889d584d95230f2132a6937`.
+  - `numcheck-v1-lora-adapter.zip` (the v1 run). SHA-256 of `adapter_model.safetensors`: `c336c522016db40de29556cf35081be4515d9a5ec819d8bd5b8139099591478f`.
+  - To score without retraining, unzip into `saves/` and run `python eval.py --tag lora --adapter saves/qwen2.5-0.5b-numcheck-lora`.
 
 ## Reproduce
 ```bash
