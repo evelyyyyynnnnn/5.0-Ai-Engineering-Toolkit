@@ -51,7 +51,7 @@ monthly statistics (2022 onward) as supported, refuted or not covered by the sou
 The claims use names, units and rounding that differ from the source.
 Accuracy: **0.7444**, against **0.2243** for the same model before fine-tuning and
 **0.5495** / **0.5583** for two text-matching rules. Limit: it accepted all 77 claims that
-stated a wrong month-on-month change. Sources: `results/*-real.json` (run 2026-12-13).
+stated a rise or fall of the wrong size or direction, or a move where there was none. Sources: `results/*-real.json` (run 2026-12-13).
 An earlier templated version, which a string rule also solved, is kept in `v1-templated/`.
 
 For the other projects, the figures are in each project's own README and results

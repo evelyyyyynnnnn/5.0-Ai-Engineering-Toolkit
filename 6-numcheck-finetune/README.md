@@ -4,7 +4,7 @@
 
 **Answer (run of 13 Dec 2026).** Partly.
 - After fine-tuning, accuracy on 1,021 held-out claims rose from **0.2243** to **0.7444**. Two simple text-matching rules scored **0.5495** and **0.5583**.
-- The fine-tuned model accepted **all 77** claims that stated a wrong month-on-month change (wrong size, wrong direction, or "unchanged" when the value moved).
+- The fine-tuned model accepted **all 77** claims that stated a rise or fall of the wrong size or direction, or a move where the value was unchanged. It also accepted 17 of 38 claims of "unchanged" when the value had moved.
 - It does better on claims worded as in training (0.8084) than on wording it never saw (0.6827), and on the five training series (0.8257) than on an unseen series (0.6667).
 
 Sources: `results/*-real.json`.
