@@ -4,7 +4,7 @@
 
 **Answer (run of 13 Dec 2026).** Partly.
 - After fine-tuning, accuracy on 1,021 held-out claims rose from **0.2243** to **0.7444**. Two simple text-matching rules scored **0.5495** and **0.5583**.
-- The fine-tuned model accepted **all 77** claims that stated a rise or fall of the wrong size or direction, or a move where the value was unchanged. It also accepted 17 of 38 claims of "unchanged" when the value had moved.
+- The fine-tuned model caught **none of the 77** claims that stated a rise or fall of the wrong size or direction, or a move where the value was unchanged. It labelled 69 of them SUPPORTED and 8 NOT_ENOUGH_INFO. Of 38 claims of "unchanged" when the value had moved, it caught 21 (2 labelled SUPPORTED, 15 NOT_ENOUGH_INFO).
 - It does better on claims worded as in training (0.8084) than on wording it never saw (0.6827), and on the five training series (0.8257) than on an unseen series (0.6667).
 
 Sources: `results/*-real.json`.
@@ -39,7 +39,7 @@ Sources: `results/*-real.json`.
 
 **What the numbers mean**
 - The base model answers NOT_ENOUGH_INFO to almost everything (1,020 of 1,021).
-- The fine-tuned model learned to match renamed statistics, units and rounding. It did not learn to check arithmetic on changes: it labels almost every change claim SUPPORTED.
+- The fine-tuned model learned to match renamed statistics, units and rounding. It did not learn to check the size or direction of a change: it labelled 69 of the 77 wrong ones SUPPORTED and the other 8 NOT_ENOUGH_INFO (`results/lora-predictions.jsonl`).
 - It also over-uses NOT_ENOUGH_INFO (precision 0.5682).
 - The rules catch every wrong change, because they look for the exact number in the source. They fail on correct claims that are reworded or rounded.
 
