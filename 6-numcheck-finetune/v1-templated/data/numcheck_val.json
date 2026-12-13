@@ -1,0 +1,722 @@
+[
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2020: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127; the 10-year Treasury constant-maturity yield averaged 1.76 percent; the U.S. unemployment rate was 3.6 percent.\n\nCLAIM:\nIn January 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2020: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127; the 10-year Treasury constant-maturity yield averaged 1.76 percent; the U.S. unemployment rate was 3.6 percent.\n\nCLAIM:\nIn January 2020, the U.S. unemployment rate was 3.6 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2020: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127; the 10-year Treasury constant-maturity yield averaged 1.76 percent; the U.S. unemployment rate was 3.6 percent.\n\nCLAIM:\nIn January 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.126.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2020: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127; the 10-year Treasury constant-maturity yield averaged 1.76 percent; the U.S. unemployment rate was 3.6 percent.\n\nCLAIM:\nIn January 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 2,591.270.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2020: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127; the 10-year Treasury constant-maturity yield averaged 1.76 percent; the U.S. unemployment rate was 3.6 percent.\n\nCLAIM:\nIn January 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 257.155.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2020: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.127; the 10-year Treasury constant-maturity yield averaged 1.76 percent; the U.S. unemployment rate was 3.6 percent.\n\nCLAIM:\nIn January 2020, the effective federal funds rate averaged 1.55 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2020: total nonfarm payroll employment was 152,293 thousand; the effective federal funds rate averaged 1.58 percent; the U.S. unemployment rate was 3.5 percent.\n\nCLAIM:\nIn February 2020, total nonfarm payroll employment was 152,293 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2020: total nonfarm payroll employment was 152,293 thousand; the effective federal funds rate averaged 1.58 percent; the U.S. unemployment rate was 3.5 percent.\n\nCLAIM:\nIn February 2020, the effective federal funds rate averaged 1.58 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2020: total nonfarm payroll employment was 152,293 thousand; the effective federal funds rate averaged 1.58 percent; the U.S. unemployment rate was 3.5 percent.\n\nCLAIM:\nIn February 2020, total nonfarm payroll employment was 152,298 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2020: total nonfarm payroll employment was 152,293 thousand; the effective federal funds rate averaged 1.58 percent; the U.S. unemployment rate was 3.5 percent.\n\nCLAIM:\nIn February 2020, total nonfarm payroll employment was 1,522,930 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2020: total nonfarm payroll employment was 152,293 thousand; the effective federal funds rate averaged 1.58 percent; the U.S. unemployment rate was 3.5 percent.\n\nCLAIM:\nIn February 2020, total nonfarm payroll employment was 149,816 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2020: total nonfarm payroll employment was 152,293 thousand; the effective federal funds rate averaged 1.58 percent; the U.S. unemployment rate was 3.5 percent.\n\nCLAIM:\nIn February 2020, the 10-year Treasury constant-maturity yield averaged 1.50 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2020: the U.S. unemployment rate was 4.4 percent; the 10-year Treasury constant-maturity yield averaged 0.87 percent; total nonfarm payroll employment was 150,895 thousand.\n\nCLAIM:\nIn March 2020, total nonfarm payroll employment was 150,895 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2020: the U.S. unemployment rate was 4.4 percent; the 10-year Treasury constant-maturity yield averaged 0.87 percent; total nonfarm payroll employment was 150,895 thousand.\n\nCLAIM:\nIn March 2020, the 10-year Treasury constant-maturity yield averaged 0.87 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2020: the U.S. unemployment rate was 4.4 percent; the 10-year Treasury constant-maturity yield averaged 0.87 percent; total nonfarm payroll employment was 150,895 thousand.\n\nCLAIM:\nIn March 2020, total nonfarm payroll employment was 151,195 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2020: the U.S. unemployment rate was 4.4 percent; the 10-year Treasury constant-maturity yield averaged 0.87 percent; total nonfarm payroll employment was 150,895 thousand.\n\nCLAIM:\nIn March 2020, total nonfarm payroll employment was 510,895 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2020: the U.S. unemployment rate was 4.4 percent; the 10-year Treasury constant-maturity yield averaged 0.87 percent; total nonfarm payroll employment was 150,895 thousand.\n\nCLAIM:\nIn March 2020, total nonfarm payroll employment was 142,548 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2020: the U.S. unemployment rate was 4.4 percent; the 10-year Treasury constant-maturity yield averaged 0.87 percent; total nonfarm payroll employment was 150,895 thousand.\n\nCLAIM:\nIn March 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 258.076.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2020: total nonfarm payroll employment was 130,426 thousand; the U.S. unemployment rate was 14.8 percent; the effective federal funds rate averaged 0.05 percent.\n\nCLAIM:\nIn April 2020, the effective federal funds rate averaged 0.05 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2020: total nonfarm payroll employment was 130,426 thousand; the U.S. unemployment rate was 14.8 percent; the effective federal funds rate averaged 0.05 percent.\n\nCLAIM:\nIn April 2020, total nonfarm payroll employment was 130,426 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2020: total nonfarm payroll employment was 130,426 thousand; the U.S. unemployment rate was 14.8 percent; the effective federal funds rate averaged 0.05 percent.\n\nCLAIM:\nIn April 2020, the effective federal funds rate averaged 0.00 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2020: total nonfarm payroll employment was 130,426 thousand; the U.S. unemployment rate was 14.8 percent; the effective federal funds rate averaged 0.05 percent.\n\nCLAIM:\nIn April 2020, the effective federal funds rate averaged 0.50 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2020: total nonfarm payroll employment was 130,426 thousand; the U.S. unemployment rate was 14.8 percent; the effective federal funds rate averaged 0.05 percent.\n\nCLAIM:\nIn April 2020, the effective federal funds rate averaged 1.55 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2020: total nonfarm payroll employment was 130,426 thousand; the U.S. unemployment rate was 14.8 percent; the effective federal funds rate averaged 0.05 percent.\n\nCLAIM:\nIn April 2020, the 10-year Treasury constant-maturity yield averaged 0.66 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2020: the effective federal funds rate averaged 0.05 percent; the 10-year Treasury constant-maturity yield averaged 0.67 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 255.802.\n\nCLAIM:\nIn May 2020, the 10-year Treasury constant-maturity yield averaged 0.67 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2020: the effective federal funds rate averaged 0.05 percent; the 10-year Treasury constant-maturity yield averaged 0.67 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 255.802.\n\nCLAIM:\nIn May 2020, the effective federal funds rate averaged 0.05 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2020: the effective federal funds rate averaged 0.05 percent; the 10-year Treasury constant-maturity yield averaged 0.67 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 255.802.\n\nCLAIM:\nIn May 2020, the 10-year Treasury constant-maturity yield averaged 0.66 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2020: the effective federal funds rate averaged 0.05 percent; the 10-year Treasury constant-maturity yield averaged 0.67 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 255.802.\n\nCLAIM:\nIn May 2020, the 10-year Treasury constant-maturity yield averaged 0.76 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2020: the effective federal funds rate averaged 0.05 percent; the 10-year Treasury constant-maturity yield averaged 0.67 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 255.802.\n\nCLAIM:\nIn May 2020, the 10-year Treasury constant-maturity yield averaged 0.87 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2020: the effective federal funds rate averaged 0.05 percent; the 10-year Treasury constant-maturity yield averaged 0.67 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 255.802.\n\nCLAIM:\nIn May 2020, total nonfarm payroll employment was 133,040 thousand.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2020: total nonfarm payroll employment was 137,671 thousand; the U.S. unemployment rate was 11.0 percent; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn June 2020, the U.S. unemployment rate was 11.0 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2020: total nonfarm payroll employment was 137,671 thousand; the U.S. unemployment rate was 11.0 percent; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn June 2020, total nonfarm payroll employment was 137,671 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2020: total nonfarm payroll employment was 137,671 thousand; the U.S. unemployment rate was 11.0 percent; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn June 2020, the U.S. unemployment rate was 11.5 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2020: total nonfarm payroll employment was 137,671 thousand; the U.S. unemployment rate was 11.0 percent; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn June 2020, the U.S. unemployment rate was 1.1 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2020: total nonfarm payroll employment was 137,671 thousand; the U.S. unemployment rate was 11.0 percent; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn June 2020, the U.S. unemployment rate was 8.4 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2020: total nonfarm payroll employment was 137,671 thousand; the U.S. unemployment rate was 11.0 percent; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn June 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 257.042.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2020: the effective federal funds rate averaged 0.09 percent; the 10-year Treasury constant-maturity yield averaged 0.62 percent; the U.S. unemployment rate was 10.2 percent.\n\nCLAIM:\nIn July 2020, the effective federal funds rate averaged 0.09 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2020: the effective federal funds rate averaged 0.09 percent; the 10-year Treasury constant-maturity yield averaged 0.62 percent; the U.S. unemployment rate was 10.2 percent.\n\nCLAIM:\nIn July 2020, the U.S. unemployment rate was 10.2 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2020: the effective federal funds rate averaged 0.09 percent; the 10-year Treasury constant-maturity yield averaged 0.62 percent; the U.S. unemployment rate was 10.2 percent.\n\nCLAIM:\nIn July 2020, the effective federal funds rate averaged 0.04 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2020: the effective federal funds rate averaged 0.09 percent; the 10-year Treasury constant-maturity yield averaged 0.62 percent; the U.S. unemployment rate was 10.2 percent.\n\nCLAIM:\nIn July 2020, the effective federal funds rate averaged 0.90 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2020: the effective federal funds rate averaged 0.09 percent; the 10-year Treasury constant-maturity yield averaged 0.62 percent; the U.S. unemployment rate was 10.2 percent.\n\nCLAIM:\nIn July 2020, the effective federal funds rate averaged 0.08 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2020: the effective federal funds rate averaged 0.09 percent; the 10-year Treasury constant-maturity yield averaged 0.62 percent; the U.S. unemployment rate was 10.2 percent.\n\nCLAIM:\nIn July 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 258.352.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2020: the 10-year Treasury constant-maturity yield averaged 0.65 percent; the effective federal funds rate averaged 0.10 percent; the U.S. unemployment rate was 8.4 percent.\n\nCLAIM:\nIn August 2020, the 10-year Treasury constant-maturity yield averaged 0.65 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2020: the 10-year Treasury constant-maturity yield averaged 0.65 percent; the effective federal funds rate averaged 0.10 percent; the U.S. unemployment rate was 8.4 percent.\n\nCLAIM:\nIn August 2020, the effective federal funds rate averaged 0.10 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2020: the 10-year Treasury constant-maturity yield averaged 0.65 percent; the effective federal funds rate averaged 0.10 percent; the U.S. unemployment rate was 8.4 percent.\n\nCLAIM:\nIn August 2020, the 10-year Treasury constant-maturity yield averaged 0.67 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2020: the 10-year Treasury constant-maturity yield averaged 0.65 percent; the effective federal funds rate averaged 0.10 percent; the U.S. unemployment rate was 8.4 percent.\n\nCLAIM:\nIn August 2020, the 10-year Treasury constant-maturity yield averaged 6.50 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2020: the 10-year Treasury constant-maturity yield averaged 0.65 percent; the effective federal funds rate averaged 0.10 percent; the U.S. unemployment rate was 8.4 percent.\n\nCLAIM:\nIn August 2020, the 10-year Treasury constant-maturity yield averaged 0.67 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2020: the 10-year Treasury constant-maturity yield averaged 0.65 percent; the effective federal funds rate averaged 0.10 percent; the U.S. unemployment rate was 8.4 percent.\n\nCLAIM:\nIn August 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 259.316.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2020: the U.S. unemployment rate was 7.8 percent; total nonfarm payroll employment was 141,770 thousand; the 10-year Treasury constant-maturity yield averaged 0.68 percent.\n\nCLAIM:\nIn September 2020, the U.S. unemployment rate was 7.8 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2020: the U.S. unemployment rate was 7.8 percent; total nonfarm payroll employment was 141,770 thousand; the 10-year Treasury constant-maturity yield averaged 0.68 percent.\n\nCLAIM:\nIn September 2020, the 10-year Treasury constant-maturity yield averaged 0.68 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2020: the U.S. unemployment rate was 7.8 percent; total nonfarm payroll employment was 141,770 thousand; the 10-year Treasury constant-maturity yield averaged 0.68 percent.\n\nCLAIM:\nIn September 2020, the U.S. unemployment rate was 8.3 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2020: the U.S. unemployment rate was 7.8 percent; total nonfarm payroll employment was 141,770 thousand; the 10-year Treasury constant-maturity yield averaged 0.68 percent.\n\nCLAIM:\nIn September 2020, the U.S. unemployment rate was 78.0 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2020: the U.S. unemployment rate was 7.8 percent; total nonfarm payroll employment was 141,770 thousand; the 10-year Treasury constant-maturity yield averaged 0.68 percent.\n\nCLAIM:\nIn September 2020, the U.S. unemployment rate was 3.7 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2020: the U.S. unemployment rate was 7.8 percent; total nonfarm payroll employment was 141,770 thousand; the 10-year Treasury constant-maturity yield averaged 0.68 percent.\n\nCLAIM:\nIn September 2020, the effective federal funds rate averaged 0.09 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2020: total nonfarm payroll employment was 142,460 thousand; the 10-year Treasury constant-maturity yield averaged 0.79 percent; the effective federal funds rate averaged 0.09 percent.\n\nCLAIM:\nIn October 2020, the 10-year Treasury constant-maturity yield averaged 0.79 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2020: total nonfarm payroll employment was 142,460 thousand; the 10-year Treasury constant-maturity yield averaged 0.79 percent; the effective federal funds rate averaged 0.09 percent.\n\nCLAIM:\nIn October 2020, total nonfarm payroll employment was 142,460 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2020: total nonfarm payroll employment was 142,460 thousand; the 10-year Treasury constant-maturity yield averaged 0.79 percent; the effective federal funds rate averaged 0.09 percent.\n\nCLAIM:\nIn October 2020, the 10-year Treasury constant-maturity yield averaged 0.80 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2020: total nonfarm payroll employment was 142,460 thousand; the 10-year Treasury constant-maturity yield averaged 0.79 percent; the effective federal funds rate averaged 0.09 percent.\n\nCLAIM:\nIn October 2020, the 10-year Treasury constant-maturity yield averaged 0.97 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2020: total nonfarm payroll employment was 142,460 thousand; the 10-year Treasury constant-maturity yield averaged 0.79 percent; the effective federal funds rate averaged 0.09 percent.\n\nCLAIM:\nIn October 2020, the 10-year Treasury constant-maturity yield averaged 1.71 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2020: total nonfarm payroll employment was 142,460 thousand; the 10-year Treasury constant-maturity yield averaged 0.79 percent; the effective federal funds rate averaged 0.09 percent.\n\nCLAIM:\nIn October 2020, the U.S. unemployment rate was 6.9 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2020: the 10-year Treasury constant-maturity yield averaged 0.87 percent; the U.S. unemployment rate was 6.7 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.\n\nCLAIM:\nIn November 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2020: the 10-year Treasury constant-maturity yield averaged 0.87 percent; the U.S. unemployment rate was 6.7 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.\n\nCLAIM:\nIn November 2020, the U.S. unemployment rate was 6.7 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2020: the 10-year Treasury constant-maturity yield averaged 0.87 percent; the U.S. unemployment rate was 6.7 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.\n\nCLAIM:\nIn November 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.916.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2020: the 10-year Treasury constant-maturity yield averaged 0.87 percent; the U.S. unemployment rate was 6.7 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.\n\nCLAIM:\nIn November 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.191.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2020: the 10-year Treasury constant-maturity yield averaged 0.87 percent; the U.S. unemployment rate was 6.7 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.\n\nCLAIM:\nIn November 2020, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 256.032.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2020: the 10-year Treasury constant-maturity yield averaged 0.87 percent; the U.S. unemployment rate was 6.7 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.\n\nCLAIM:\nIn November 2020, the effective federal funds rate averaged 0.09 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2020: the U.S. unemployment rate was 6.7 percent; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 142,548 thousand.\n\nCLAIM:\nIn December 2020, the U.S. unemployment rate was 6.7 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2020: the U.S. unemployment rate was 6.7 percent; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 142,548 thousand.\n\nCLAIM:\nIn December 2020, the effective federal funds rate averaged 0.09 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2020: the U.S. unemployment rate was 6.7 percent; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 142,548 thousand.\n\nCLAIM:\nIn December 2020, the U.S. unemployment rate was 6.4 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2020: the U.S. unemployment rate was 6.7 percent; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 142,548 thousand.\n\nCLAIM:\nIn December 2020, the U.S. unemployment rate was 0.7 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2020: the U.S. unemployment rate was 6.7 percent; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 142,548 thousand.\n\nCLAIM:\nIn December 2020, the U.S. unemployment rate was 4.1 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2020: the U.S. unemployment rate was 6.7 percent; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 142,548 thousand.\n\nCLAIM:\nIn December 2020, the 10-year Treasury constant-maturity yield averaged 0.93 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2021: the 10-year Treasury constant-maturity yield averaged 1.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687; the U.S. unemployment rate was 6.4 percent.\n\nCLAIM:\nIn January 2021, the 10-year Treasury constant-maturity yield averaged 1.08 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2021: the 10-year Treasury constant-maturity yield averaged 1.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687; the U.S. unemployment rate was 6.4 percent.\n\nCLAIM:\nIn January 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2021: the 10-year Treasury constant-maturity yield averaged 1.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687; the U.S. unemployment rate was 6.4 percent.\n\nCLAIM:\nIn January 2021, the 10-year Treasury constant-maturity yield averaged 1.10 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2021: the 10-year Treasury constant-maturity yield averaged 1.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687; the U.S. unemployment rate was 6.4 percent.\n\nCLAIM:\nIn January 2021, the 10-year Treasury constant-maturity yield averaged 10.80 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2021: the 10-year Treasury constant-maturity yield averaged 1.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687; the U.S. unemployment rate was 6.4 percent.\n\nCLAIM:\nIn January 2021, the 10-year Treasury constant-maturity yield averaged 0.87 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for January 2021: the 10-year Treasury constant-maturity yield averaged 1.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 262.687; the U.S. unemployment rate was 6.4 percent.\n\nCLAIM:\nIn January 2021, total nonfarm payroll employment was 142,863 thousand.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 263.579; the U.S. unemployment rate was 6.2 percent.\n\nCLAIM:\nIn February 2021, the effective federal funds rate averaged 0.08 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 263.579; the U.S. unemployment rate was 6.2 percent.\n\nCLAIM:\nIn February 2021, the U.S. unemployment rate was 6.2 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 263.579; the U.S. unemployment rate was 6.2 percent.\n\nCLAIM:\nIn February 2021, the effective federal funds rate averaged 0.05 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 263.579; the U.S. unemployment rate was 6.2 percent.\n\nCLAIM:\nIn February 2021, the effective federal funds rate averaged 0.01 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 263.579; the U.S. unemployment rate was 6.2 percent.\n\nCLAIM:\nIn February 2021, the effective federal funds rate averaged 3.78 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for February 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 263.579; the U.S. unemployment rate was 6.2 percent.\n\nCLAIM:\nIn February 2021, total nonfarm payroll employment was 143,380 thousand.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2021: the 10-year Treasury constant-maturity yield averaged 1.61 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961; total nonfarm payroll employment was 144,232 thousand.\n\nCLAIM:\nIn March 2021, total nonfarm payroll employment was 144,232 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2021: the 10-year Treasury constant-maturity yield averaged 1.61 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961; total nonfarm payroll employment was 144,232 thousand.\n\nCLAIM:\nIn March 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2021: the 10-year Treasury constant-maturity yield averaged 1.61 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961; total nonfarm payroll employment was 144,232 thousand.\n\nCLAIM:\nIn March 2021, total nonfarm payroll employment was 144,234 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2021: the 10-year Treasury constant-maturity yield averaged 1.61 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961; total nonfarm payroll employment was 144,232 thousand.\n\nCLAIM:\nIn March 2021, total nonfarm payroll employment was 144,223 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2021: the 10-year Treasury constant-maturity yield averaged 1.61 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961; total nonfarm payroll employment was 144,232 thousand.\n\nCLAIM:\nIn March 2021, total nonfarm payroll employment was 133,040 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for March 2021: the 10-year Treasury constant-maturity yield averaged 1.61 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 264.961; total nonfarm payroll employment was 144,232 thousand.\n\nCLAIM:\nIn March 2021, the U.S. unemployment rate was 6.1 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2021: the 10-year Treasury constant-maturity yield averaged 1.64 percent; total nonfarm payroll employment was 144,587 thousand; the U.S. unemployment rate was 6.1 percent.\n\nCLAIM:\nIn April 2021, total nonfarm payroll employment was 144,587 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2021: the 10-year Treasury constant-maturity yield averaged 1.64 percent; total nonfarm payroll employment was 144,587 thousand; the U.S. unemployment rate was 6.1 percent.\n\nCLAIM:\nIn April 2021, the 10-year Treasury constant-maturity yield averaged 1.64 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2021: the 10-year Treasury constant-maturity yield averaged 1.64 percent; total nonfarm payroll employment was 144,587 thousand; the U.S. unemployment rate was 6.1 percent.\n\nCLAIM:\nIn April 2021, total nonfarm payroll employment was 144,787 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2021: the 10-year Treasury constant-maturity yield averaged 1.64 percent; total nonfarm payroll employment was 144,587 thousand; the U.S. unemployment rate was 6.1 percent.\n\nCLAIM:\nIn April 2021, total nonfarm payroll employment was 414,587 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2021: the 10-year Treasury constant-maturity yield averaged 1.64 percent; total nonfarm payroll employment was 144,587 thousand; the U.S. unemployment rate was 6.1 percent.\n\nCLAIM:\nIn April 2021, total nonfarm payroll employment was 150,618 thousand.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for April 2021: the 10-year Treasury constant-maturity yield averaged 1.64 percent; total nonfarm payroll employment was 144,587 thousand; the U.S. unemployment rate was 6.1 percent.\n\nCLAIM:\nIn April 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 266.614.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2021: the 10-year Treasury constant-maturity yield averaged 1.62 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383; the U.S. unemployment rate was 5.8 percent.\n\nCLAIM:\nIn May 2021, the U.S. unemployment rate was 5.8 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2021: the 10-year Treasury constant-maturity yield averaged 1.62 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383; the U.S. unemployment rate was 5.8 percent.\n\nCLAIM:\nIn May 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2021: the 10-year Treasury constant-maturity yield averaged 1.62 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383; the U.S. unemployment rate was 5.8 percent.\n\nCLAIM:\nIn May 2021, the U.S. unemployment rate was 5.9 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2021: the 10-year Treasury constant-maturity yield averaged 1.62 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383; the U.S. unemployment rate was 5.8 percent.\n\nCLAIM:\nIn May 2021, the U.S. unemployment rate was 0.6 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2021: the 10-year Treasury constant-maturity yield averaged 1.62 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383; the U.S. unemployment rate was 5.8 percent.\n\nCLAIM:\nIn May 2021, the U.S. unemployment rate was 3.5 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for May 2021: the 10-year Treasury constant-maturity yield averaged 1.62 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 268.383; the U.S. unemployment rate was 5.8 percent.\n\nCLAIM:\nIn May 2021, the effective federal funds rate averaged 0.06 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2021: the effective federal funds rate averaged 0.08 percent; the 10-year Treasury constant-maturity yield averaged 1.52 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 270.654.\n\nCLAIM:\nIn June 2021, the effective federal funds rate averaged 0.08 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2021: the effective federal funds rate averaged 0.08 percent; the 10-year Treasury constant-maturity yield averaged 1.52 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 270.654.\n\nCLAIM:\nIn June 2021, the 10-year Treasury constant-maturity yield averaged 1.52 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2021: the effective federal funds rate averaged 0.08 percent; the 10-year Treasury constant-maturity yield averaged 1.52 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 270.654.\n\nCLAIM:\nIn June 2021, the effective federal funds rate averaged 0.13 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2021: the effective federal funds rate averaged 0.08 percent; the 10-year Treasury constant-maturity yield averaged 1.52 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 270.654.\n\nCLAIM:\nIn June 2021, the effective federal funds rate averaged 0.80 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2021: the effective federal funds rate averaged 0.08 percent; the 10-year Treasury constant-maturity yield averaged 1.52 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 270.654.\n\nCLAIM:\nIn June 2021, the effective federal funds rate averaged 4.57 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for June 2021: the effective federal funds rate averaged 0.08 percent; the 10-year Treasury constant-maturity yield averaged 1.52 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 270.654.\n\nCLAIM:\nIn June 2021, total nonfarm payroll employment was 145,820 thousand.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 271.903; the 10-year Treasury constant-maturity yield averaged 1.32 percent; total nonfarm payroll employment was 146,762 thousand.\n\nCLAIM:\nIn July 2021, the 10-year Treasury constant-maturity yield averaged 1.32 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 271.903; the 10-year Treasury constant-maturity yield averaged 1.32 percent; total nonfarm payroll employment was 146,762 thousand.\n\nCLAIM:\nIn July 2021, total nonfarm payroll employment was 146,762 thousand.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 271.903; the 10-year Treasury constant-maturity yield averaged 1.32 percent; total nonfarm payroll employment was 146,762 thousand.\n\nCLAIM:\nIn July 2021, the 10-year Treasury constant-maturity yield averaged 1.30 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 271.903; the 10-year Treasury constant-maturity yield averaged 1.32 percent; total nonfarm payroll employment was 146,762 thousand.\n\nCLAIM:\nIn July 2021, the 10-year Treasury constant-maturity yield averaged 0.13 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 271.903; the 10-year Treasury constant-maturity yield averaged 1.32 percent; total nonfarm payroll employment was 146,762 thousand.\n\nCLAIM:\nIn July 2021, the 10-year Treasury constant-maturity yield averaged 2.90 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for July 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 271.903; the 10-year Treasury constant-maturity yield averaged 1.32 percent; total nonfarm payroll employment was 146,762 thousand.\n\nCLAIM:\nIn July 2021, the U.S. unemployment rate was 5.4 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 147,314 thousand.\n\nCLAIM:\nIn August 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 147,314 thousand.\n\nCLAIM:\nIn August 2021, the effective federal funds rate averaged 0.09 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 147,314 thousand.\n\nCLAIM:\nIn August 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.671.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 147,314 thousand.\n\nCLAIM:\nIn August 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 722.676.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 147,314 thousand.\n\nCLAIM:\nIn August 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 260.911.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for August 2021: the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 272.676; the effective federal funds rate averaged 0.09 percent; total nonfarm payroll employment was 147,314 thousand.\n\nCLAIM:\nIn August 2021, the 10-year Treasury constant-maturity yield averaged 1.28 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 273.910; the 10-year Treasury constant-maturity yield averaged 1.37 percent.\n\nCLAIM:\nIn September 2021, the effective federal funds rate averaged 0.08 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 273.910; the 10-year Treasury constant-maturity yield averaged 1.37 percent.\n\nCLAIM:\nIn September 2021, the 10-year Treasury constant-maturity yield averaged 1.37 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 273.910; the 10-year Treasury constant-maturity yield averaged 1.37 percent.\n\nCLAIM:\nIn September 2021, the effective federal funds rate averaged 0.03 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 273.910; the 10-year Treasury constant-maturity yield averaged 1.37 percent.\n\nCLAIM:\nIn September 2021, the effective federal funds rate averaged 0.80 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 273.910; the 10-year Treasury constant-maturity yield averaged 1.37 percent.\n\nCLAIM:\nIn September 2021, the effective federal funds rate averaged 0.07 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for September 2021: the effective federal funds rate averaged 0.08 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 273.910; the 10-year Treasury constant-maturity yield averaged 1.37 percent.\n\nCLAIM:\nIn September 2021, the U.S. unemployment rate was 4.7 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2021: the U.S. unemployment rate was 4.5 percent; the 10-year Treasury constant-maturity yield averaged 1.58 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.\n\nCLAIM:\nIn October 2021, the 10-year Treasury constant-maturity yield averaged 1.58 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2021: the U.S. unemployment rate was 4.5 percent; the 10-year Treasury constant-maturity yield averaged 1.58 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.\n\nCLAIM:\nIn October 2021, the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2021: the U.S. unemployment rate was 4.5 percent; the 10-year Treasury constant-maturity yield averaged 1.58 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.\n\nCLAIM:\nIn October 2021, the 10-year Treasury constant-maturity yield averaged 1.60 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2021: the U.S. unemployment rate was 4.5 percent; the 10-year Treasury constant-maturity yield averaged 1.58 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.\n\nCLAIM:\nIn October 2021, the 10-year Treasury constant-maturity yield averaged 1.85 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2021: the U.S. unemployment rate was 4.5 percent; the 10-year Treasury constant-maturity yield averaged 1.58 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.\n\nCLAIM:\nIn October 2021, the 10-year Treasury constant-maturity yield averaged 1.28 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for October 2021: the U.S. unemployment rate was 4.5 percent; the 10-year Treasury constant-maturity yield averaged 1.58 percent; the Consumer Price Index for All Urban Consumers (seasonally adjusted, 1982-84=100) stood at 276.550.\n\nCLAIM:\nIn October 2021, total nonfarm payroll employment was 148,572 thousand.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2021: the U.S. unemployment rate was 4.1 percent; total nonfarm payroll employment was 149,230 thousand; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn November 2021, the effective federal funds rate averaged 0.08 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2021: the U.S. unemployment rate was 4.1 percent; total nonfarm payroll employment was 149,230 thousand; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn November 2021, the U.S. unemployment rate was 4.1 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2021: the U.S. unemployment rate was 4.1 percent; total nonfarm payroll employment was 149,230 thousand; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn November 2021, the effective federal funds rate averaged 0.10 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2021: the U.S. unemployment rate was 4.1 percent; total nonfarm payroll employment was 149,230 thousand; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn November 2021, the effective federal funds rate averaged 0.80 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2021: the U.S. unemployment rate was 4.1 percent; total nonfarm payroll employment was 149,230 thousand; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn November 2021, the effective federal funds rate averaged 1.55 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for November 2021: the U.S. unemployment rate was 4.1 percent; total nonfarm payroll employment was 149,230 thousand; the effective federal funds rate averaged 0.08 percent.\n\nCLAIM:\nIn November 2021, the 10-year Treasury constant-maturity yield averaged 1.56 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2021: the effective federal funds rate averaged 0.08 percent; the U.S. unemployment rate was 3.9 percent; total nonfarm payroll employment was 149,816 thousand.\n\nCLAIM:\nIn December 2021, the U.S. unemployment rate was 3.9 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2021: the effective federal funds rate averaged 0.08 percent; the U.S. unemployment rate was 3.9 percent; total nonfarm payroll employment was 149,816 thousand.\n\nCLAIM:\nIn December 2021, the effective federal funds rate averaged 0.08 percent.",
+  "output": "SUPPORTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2021: the effective federal funds rate averaged 0.08 percent; the U.S. unemployment rate was 3.9 percent; total nonfarm payroll employment was 149,816 thousand.\n\nCLAIM:\nIn December 2021, the U.S. unemployment rate was 3.4 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2021: the effective federal funds rate averaged 0.08 percent; the U.S. unemployment rate was 3.9 percent; total nonfarm payroll employment was 149,816 thousand.\n\nCLAIM:\nIn December 2021, the U.S. unemployment rate was 39.0 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2021: the effective federal funds rate averaged 0.08 percent; the U.S. unemployment rate was 3.9 percent; total nonfarm payroll employment was 149,816 thousand.\n\nCLAIM:\nIn December 2021, the U.S. unemployment rate was 4.7 percent.",
+  "output": "REFUTED"
+ },
+ {
+  "instruction": "You check numbers in financial text. Read the SOURCE and the CLAIM. Answer with exactly one word: SUPPORTED if the source states the claim's number for that period, REFUTED if the source gives a different number or the number belongs to a different period, NOT_ENOUGH_INFO if the source does not cover the claim.",
+  "input": "SOURCE:\nOfficial U.S. statistics for December 2021: the effective federal funds rate averaged 0.08 percent; the U.S. unemployment rate was 3.9 percent; total nonfarm payroll employment was 149,816 thousand.\n\nCLAIM:\nIn December 2021, the 10-year Treasury constant-maturity yield averaged 1.47 percent.",
+  "output": "NOT_ENOUGH_INFO"
+ }
+]

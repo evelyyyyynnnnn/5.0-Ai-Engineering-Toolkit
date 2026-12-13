@@ -1,0 +1,8 @@
+{
+ "numcheck_train": {
+  "file_name": "numcheck_train.json"
+ },
+ "numcheck_val": {
+  "file_name": "numcheck_val.json"
+ }
+}

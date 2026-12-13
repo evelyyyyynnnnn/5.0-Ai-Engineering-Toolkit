@@ -13,9 +13,9 @@ stability (`3.0`) and decision auditing (`4.0`).
 
 | | |
 |---|---|
-| Projects with a recorded run on real data | **4 of 5** (the fetch harness is tooling, by design) |
-| Tests across the five suites | **172** |
-| Most recent reportable run | 2026-09-12 |
+| Projects with a recorded run on real data | **5 of 6** (the fetch harness is tooling, by design) |
+| Tests across the six suites | **179** |
+| Most recent reportable run | 2026-12-13 |
 
 ## Projects
 
@@ -26,6 +26,7 @@ stability (`3.0`) and decision auditing (`4.0`).
 | [`3-quant-productivity-toolkit/`](3-quant-productivity-toolkit/) | Quant Researcher Productivity Toolkit (`qkit-research`) | Fama-French daily research factors | 2026-09-07 | 42 |
 | [`4-risk-portfolio-saas/`](4-risk-portfolio-saas/) | Risk-Portfolio Prototype | Fama-French 10 industry daily returns | 2026-09-07 | 38 |
 | [`5-data-fetch-harness/`](5-data-fetch-harness/) | Data Fetch Harness | Tooling; no measured result of its own | — | 10 |
+| [`6-numcheck-finetune/`](6-numcheck-finetune/) | Number checking with a LoRA fine-tuned open model | FRED monthly series (BLS, Federal Reserve Board, Census) | 2026-12-13 | 7 |
 
 ## Headline result
 
@@ -42,6 +43,16 @@ Sources: `results/llm-qwen2-5-coder-7b-real.json` and
 `results/llm-gemma4-latest-real.json` (generated 2026-09-12). The project's
 `results/latest-real.json` is a stub-only run (`any_language_model_run: false`) and
 measures the harness, not a model.
+
+### Number checking with a fine-tuned open model — [`6-numcheck-finetune/`](6-numcheck-finetune/)
+
+A LoRA fine-tune of `Qwen2.5-0.5B-Instruct` labels 1,021 held-out claims about official
+monthly statistics (2022 onward) as supported, refuted or not covered by the source.
+The claims use names, units and rounding that differ from the source.
+Accuracy: **0.7444**, against **0.2243** for the same model before fine-tuning and
+**0.5495** / **0.5583** for two text-matching rules. Limit: it accepted all 77 claims that
+stated a wrong month-on-month change. Sources: `results/*-real.json` (run 2026-12-13).
+An earlier templated version, which a string rule also solved, is kept in `v1-templated/`.
 
 For the other projects, the figures are in each project's own README and results
 file, with the run date. No figure is quoted on this page unless it is.

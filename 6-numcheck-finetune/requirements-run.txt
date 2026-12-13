@@ -1,0 +1,6 @@
+# Needed to train and score. The light test suite needs only the standard library.
+# Versions used for the recorded run: torch 2.15.0, transformers 5.27.1, peft 0.22.0, accelerate 1.16.0
+torch>=2.4
+transformers>=4.45
+peft>=0.12
+accelerate>=0.30

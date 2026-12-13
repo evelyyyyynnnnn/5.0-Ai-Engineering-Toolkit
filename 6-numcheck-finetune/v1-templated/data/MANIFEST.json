@@ -1,0 +1,53 @@
+{
+ "built_utc": "2026-12-13T16:07:17+00:00",
+ "seed": 42,
+ "sources": {
+  "UNRATE": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+   "sha256": "2e01edb288c3e74a52da35706133d763ec6b488b56d5edb51a0ef57fa01e7754",
+   "first": "1948-01",
+   "last": "2026-11"
+  },
+  "CPIAUCSL": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+   "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080",
+   "first": "1947-01",
+   "last": "2026-11"
+  },
+  "FEDFUNDS": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+   "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+   "first": "1954-07",
+   "last": "2026-11"
+  },
+  "PAYEMS": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
+   "sha256": "29bdd624081ff5b8fbe062c0ef67afc6107c523b4d42407e6f10f089d2b12ad1",
+   "first": "1939-01",
+   "last": "2026-11"
+  },
+  "GS10": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10",
+   "sha256": "8c689104d326b3d239b5cfd4af2c6e6843aee6f8cb50d9476447a0adeaf8157a",
+   "first": "1953-04",
+   "last": "2026-11"
+  },
+  "HOUST": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
+   "sha256": "25cddb53a96d534c100693789b58842e29ac58da83520380e8aa346458b67457",
+   "first": "1959-01",
+   "last": "2026-10"
+  }
+ },
+ "counts": {
+  "train": 1440,
+  "val": 144,
+  "test_seen_series": 353,
+  "test_unseen_series": 290
+ },
+ "files_sha256": {
+  "numcheck_test.jsonl": "397251872db9035eacde13f2e980a231649514798a8706e9562af696d638acaa",
+  "numcheck_train.json": "873552c15ee4278293b48345cbf231ff57a44f25ca46943ebc72ffe7d49008dc",
+  "numcheck_val.json": "bf61676ab909a6a64746485f9496a0e545fc66b0cc3719b935581d178418f2fa"
+ }
+}

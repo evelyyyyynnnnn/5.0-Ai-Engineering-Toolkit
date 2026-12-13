@@ -1,0 +1,486 @@
+{
+ "tag": "rule-number_lookup",
+ "model": "rule: number_lookup (no model)",
+ "run_utc": "2026-12-13T16:54:43+00:00",
+ "test_file_sha256": "9f44914a1cbebdb7138505ee2474195e46ceb97d47e90f894883cc1cab10adff",
+ "all": {
+  "n": 1021,
+  "accuracy": 0.5583,
+  "macro_f1": 0.5367,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 0.5302,
+    "recall": 0.229,
+    "f1": 0.3198,
+    "support": 345
+   },
+   "REFUTED": {
+    "precision": 0.4974,
+    "recall": 0.8434,
+    "f1": 0.6257,
+    "support": 447
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 0.4978,
+    "f1": 0.6647,
+    "support": 229
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_value": {
+    "correct": 114,
+    "n": 115,
+    "accuracy": 0.9913
+   },
+   "change_claimed_flat": {
+    "correct": 36,
+    "n": 38,
+    "accuracy": 0.9474
+   },
+   "change_claimed_move": {
+    "correct": 13,
+    "n": 13,
+    "accuracy": 1.0
+   },
+   "change_correct": {
+    "correct": 0,
+    "n": 102,
+    "accuracy": 0.0
+   },
+   "change_flat_correct": {
+    "correct": 1,
+    "n": 13,
+    "accuracy": 0.0769
+   },
+   "change_wrong_direction": {
+    "correct": 32,
+    "n": 32,
+    "accuracy": 1.0
+   },
+   "change_wrong_magnitude": {
+    "correct": 32,
+    "n": 32,
+    "accuracy": 1.0
+   },
+   "exact_reformatted": {
+    "correct": 77,
+    "n": 115,
+    "accuracy": 0.6696
+   },
+   "period_not_in_source": {
+    "correct": 114,
+    "n": 114,
+    "accuracy": 1.0
+   },
+   "prior_month_value": {
+    "correct": 35,
+    "n": 102,
+    "accuracy": 0.3431
+   },
+   "rounded": {
+    "correct": 1,
+    "n": 115,
+    "accuracy": 0.0087
+   },
+   "rounded_wrong": {
+    "correct": 115,
+    "n": 115,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 0,
+    "n": 115,
+    "accuracy": 0.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "SUPPORTED": 149,
+   "REFUTED": 758,
+   "NOT_ENOUGH_INFO": 114
+  }
+ },
+ "test_seen_series": {
+  "n": 499,
+  "accuracy": 0.5691,
+  "macro_f1": 0.5601,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 0.5714,
+    "recall": 0.3041,
+    "f1": 0.3969,
+    "support": 171
+   },
+   "REFUTED": {
+    "precision": 0.5,
+    "recall": 0.8186,
+    "f1": 0.6208,
+    "support": 215
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 0.4956,
+    "f1": 0.6627,
+    "support": 113
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_value": {
+    "correct": 56,
+    "n": 57,
+    "accuracy": 0.9825
+   },
+   "change_claimed_flat": {
+    "correct": 10,
+    "n": 12,
+    "accuracy": 0.8333
+   },
+   "change_claimed_move": {
+    "correct": 13,
+    "n": 13,
+    "accuracy": 1.0
+   },
+   "change_correct": {
+    "correct": 0,
+    "n": 44,
+    "accuracy": 0.0
+   },
+   "change_flat_correct": {
+    "correct": 1,
+    "n": 13,
+    "accuracy": 0.0769
+   },
+   "change_wrong_direction": {
+    "correct": 15,
+    "n": 15,
+    "accuracy": 1.0
+   },
+   "change_wrong_magnitude": {
+    "correct": 17,
+    "n": 17,
+    "accuracy": 1.0
+   },
+   "exact_reformatted": {
+    "correct": 50,
+    "n": 57,
+    "accuracy": 0.8772
+   },
+   "period_not_in_source": {
+    "correct": 56,
+    "n": 56,
+    "accuracy": 1.0
+   },
+   "prior_month_value": {
+    "correct": 8,
+    "n": 44,
+    "accuracy": 0.1818
+   },
+   "rounded": {
+    "correct": 1,
+    "n": 57,
+    "accuracy": 0.0175
+   },
+   "rounded_wrong": {
+    "correct": 57,
+    "n": 57,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 0,
+    "n": 57,
+    "accuracy": 0.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "SUPPORTED": 91,
+   "REFUTED": 352,
+   "NOT_ENOUGH_INFO": 56
+  }
+ },
+ "test_unseen_series": {
+  "n": 522,
+  "accuracy": 0.5479,
+  "macro_f1": 0.5099,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 0.4655,
+    "recall": 0.1552,
+    "f1": 0.2328,
+    "support": 174
+   },
+   "REFUTED": {
+    "precision": 0.4951,
+    "recall": 0.8664,
+    "f1": 0.6301,
+    "support": 232
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667,
+    "support": 116
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_value": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "change_claimed_flat": {
+    "correct": 26,
+    "n": 26,
+    "accuracy": 1.0
+   },
+   "change_correct": {
+    "correct": 0,
+    "n": 58,
+    "accuracy": 0.0
+   },
+   "change_wrong_direction": {
+    "correct": 17,
+    "n": 17,
+    "accuracy": 1.0
+   },
+   "change_wrong_magnitude": {
+    "correct": 15,
+    "n": 15,
+    "accuracy": 1.0
+   },
+   "exact_reformatted": {
+    "correct": 27,
+    "n": 58,
+    "accuracy": 0.4655
+   },
+   "period_not_in_source": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "prior_month_value": {
+    "correct": 27,
+    "n": 58,
+    "accuracy": 0.4655
+   },
+   "rounded": {
+    "correct": 0,
+    "n": 58,
+    "accuracy": 0.0
+   },
+   "rounded_wrong": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 0,
+    "n": 58,
+    "accuracy": 0.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "REFUTED": 406,
+   "SUPPORTED": 58,
+   "NOT_ENOUGH_INFO": 58
+  }
+ },
+ "phrasing_seen": {
+  "n": 501,
+  "accuracy": 0.5649,
+  "macro_f1": 0.5459,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 0.5185,
+    "recall": 0.2577,
+    "f1": 0.3443,
+    "support": 163
+   },
+   "REFUTED": {
+    "precision": 0.5055,
+    "recall": 0.8243,
+    "f1": 0.6267,
+    "support": 222
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667,
+    "support": 116
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_value": {
+    "correct": 54,
+    "n": 55,
+    "accuracy": 0.9818
+   },
+   "change_claimed_flat": {
+    "correct": 17,
+    "n": 19,
+    "accuracy": 0.8947
+   },
+   "change_claimed_move": {
+    "correct": 5,
+    "n": 5,
+    "accuracy": 1.0
+   },
+   "change_correct": {
+    "correct": 0,
+    "n": 47,
+    "accuracy": 0.0
+   },
+   "change_flat_correct": {
+    "correct": 0,
+    "n": 3,
+    "accuracy": 0.0
+   },
+   "change_wrong_direction": {
+    "correct": 22,
+    "n": 22,
+    "accuracy": 1.0
+   },
+   "change_wrong_magnitude": {
+    "correct": 16,
+    "n": 16,
+    "accuracy": 1.0
+   },
+   "exact_reformatted": {
+    "correct": 42,
+    "n": 61,
+    "accuracy": 0.6885
+   },
+   "period_not_in_source": {
+    "correct": 58,
+    "n": 58,
+    "accuracy": 1.0
+   },
+   "prior_month_value": {
+    "correct": 16,
+    "n": 52,
+    "accuracy": 0.3077
+   },
+   "rounded": {
+    "correct": 0,
+    "n": 52,
+    "accuracy": 0.0
+   },
+   "rounded_wrong": {
+    "correct": 53,
+    "n": 53,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 0,
+    "n": 58,
+    "accuracy": 0.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "REFUTED": 362,
+   "NOT_ENOUGH_INFO": 58,
+   "SUPPORTED": 81
+  }
+ },
+ "phrasing_unseen": {
+  "n": 520,
+  "accuracy": 0.5519,
+  "macro_f1": 0.5278,
+  "per_label": {
+   "SUPPORTED": {
+    "precision": 0.5441,
+    "recall": 0.2033,
+    "f1": 0.296,
+    "support": 182
+   },
+   "REFUTED": {
+    "precision": 0.4899,
+    "recall": 0.8622,
+    "f1": 0.6248,
+    "support": 225
+   },
+   "NOT_ENOUGH_INFO": {
+    "precision": 1.0,
+    "recall": 0.4956,
+    "f1": 0.6627,
+    "support": 113
+   }
+  },
+  "accuracy_by_subtype": {
+   "altered_value": {
+    "correct": 60,
+    "n": 60,
+    "accuracy": 1.0
+   },
+   "change_claimed_flat": {
+    "correct": 19,
+    "n": 19,
+    "accuracy": 1.0
+   },
+   "change_claimed_move": {
+    "correct": 8,
+    "n": 8,
+    "accuracy": 1.0
+   },
+   "change_correct": {
+    "correct": 0,
+    "n": 55,
+    "accuracy": 0.0
+   },
+   "change_flat_correct": {
+    "correct": 1,
+    "n": 10,
+    "accuracy": 0.1
+   },
+   "change_wrong_direction": {
+    "correct": 10,
+    "n": 10,
+    "accuracy": 1.0
+   },
+   "change_wrong_magnitude": {
+    "correct": 16,
+    "n": 16,
+    "accuracy": 1.0
+   },
+   "exact_reformatted": {
+    "correct": 35,
+    "n": 54,
+    "accuracy": 0.6481
+   },
+   "period_not_in_source": {
+    "correct": 56,
+    "n": 56,
+    "accuracy": 1.0
+   },
+   "prior_month_value": {
+    "correct": 19,
+    "n": 50,
+    "accuracy": 0.38
+   },
+   "rounded": {
+    "correct": 1,
+    "n": 63,
+    "accuracy": 0.0159
+   },
+   "rounded_wrong": {
+    "correct": 62,
+    "n": 62,
+    "accuracy": 1.0
+   },
+   "series_not_in_source": {
+    "correct": 0,
+    "n": 57,
+    "accuracy": 0.0
+   }
+  },
+  "unparsed": 0,
+  "predicted_label_counts": {
+   "SUPPORTED": 68,
+   "REFUTED": 396,
+   "NOT_ENOUGH_INFO": 56
+  }
+ }
+}

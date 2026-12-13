@@ -1,0 +1,48 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "device": "mps",
+ "args": {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "epochs": 3,
+  "lr": 0.0002,
+  "batch": 2,
+  "grad_accum": 4,
+  "rank": 16,
+  "max_len": 512,
+  "seed": 42,
+  "out": "saves/qwen2.5-0.5b-numcheck-lora"
+ },
+ "trainable_params": 8798208,
+ "total_params": 502830976,
+ "train_examples": 2137,
+ "val_examples": 213,
+ "train_file_sha256": "da58ab733d22813daeea6f820d07f12e06e5bd89d8b65c7631ae295d19d044ae",
+ "val_file_sha256": "b8ffc23446bddfb408cfad21959cad388fa2ae44b98093536437beb1a3c8c3aa",
+ "started_utc": "2026-12-13T16:56:47+00:00",
+ "python": "3.13.9",
+ "torch": "2.15.0",
+ "val_loss_before": 0.542,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_loss": 0.1532,
+   "val_loss": 0.0573,
+   "elapsed_s": 1215.3
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.0634,
+   "val_loss": 0.0414,
+   "elapsed_s": 2424.1
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0447,
+   "val_loss": 0.0368,
+   "elapsed_s": 3621.7
+  }
+ ],
+ "finished_utc": "2026-12-13T17:57:46+00:00",
+ "train_seconds": 3622.2,
+ "adapter_dir": "saves/qwen2.5-0.5b-numcheck-lora"
+}
